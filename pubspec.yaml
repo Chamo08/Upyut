@@ -1,0 +1,27 @@
+
+name: upyut
+description: Upyut - app base with localization and Firebase placeholders
+publish_to: 'none'
+version: 0.0.1
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  easy_localization: ^3.0.5
+  firebase_core: ^2.14.0
+  firebase_auth: ^4.6.0
+  cloud_firestore: ^4.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/langs/
+    - assets/images/

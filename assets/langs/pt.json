@@ -1,0 +1,20 @@
+{
+  "welcome": "Bem-vindo ao Upyut",
+  "register": "Registrar-se",
+  "login": "Entrar",
+  "motivation": "Cada dia conta, continue avançando!",
+  "name": "Nome",
+  "email": "Email",
+  "password": "Senha",
+  "age": "Idade",
+  "weight": "Peso",
+  "height": "Altura",
+  "goal": "Objetivo",
+  "required": "Campo obrigatório",
+  "password_error": "A senha deve ter pelo menos 6 caracteres",
+  "home": "Início",
+  "welcome_back": "Bem-vindo de volta!",
+  "forgot_password": "Esqueceu sua senha?",
+  "password_reset_sent": "Email de redefinição de senha enviado.",
+  "no_account": "Não tem uma conta? Registre-se"
+}

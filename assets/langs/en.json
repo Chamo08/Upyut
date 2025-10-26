@@ -1,0 +1,20 @@
+{
+  "welcome": "Welcome to Upyut",
+  "register": "Sign Up",
+  "login": "Log In",
+  "motivation": "Every day counts, keep going!",
+  "name": "Name",
+  "email": "Email",
+  "password": "Password",
+  "age": "Age",
+  "weight": "Weight",
+  "height": "Height",
+  "goal": "Goal",
+  "required": "Required field",
+  "password_error": "Password must be at least 6 characters",
+  "home": "Home",
+  "welcome_back": "Welcome back!",
+  "forgot_password": "Forgot your password?",
+  "password_reset_sent": "Password reset email sent.",
+  "no_account": "Don't have an account? Sign up"
+}
